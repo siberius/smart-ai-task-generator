@@ -1,5 +1,9 @@
 # Smart Prompt: Generátor výukových úkolů v éře AI (SMART-AI)
 
+> Online článek a kontext na Vibemaker: [Generátor SMART-AI úkolů](https://vibemaker.cz/clanek/smart-ai-generator-ukolu/)
+
+[![Generátor SMART-AI úkolů](docs/nahled.gif)](https://vibemaker.cz/clanek/smart-ai-generator-ukolu/)
+
 [English](README.md)
 
 Didaktický prompt pro učitele, který navrhuje výukové úkoly odolné proti prostému opsání z AI: žáci využívají AI jako partnera k přemýšlení, ověřují její výstupy v realitě a dokládají svůj postup.

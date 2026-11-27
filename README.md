@@ -1,5 +1,9 @@
 # Smart Prompt: SMART-AI Learning Task Generator
 
+> Article and context on Vibemaker: [SMART-AI Learning Task Generator](https://vibemaker.cz/clanek/smart-ai-generator-ukolu/)
+
+[![SMART-AI Learning Task Generator](docs/nahled.gif)](https://vibemaker.cz/clanek/smart-ai-generator-ukolu/)
+
 [Česky](README.cs.md)
 
 An instructional design prompt that helps teachers create cheat-resistant assignments where students use AI as a thinking partner, verify outputs against reality and document their process.
