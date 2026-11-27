@@ -2,7 +2,11 @@
 
 > Article and context on Vibemaker: [SMART-AI Learning Task Generator](https://vibemaker.cz/clanek/smart-ai-generator-ukolu/)
 
-[![SMART-AI Learning Task Generator](docs/nahled.gif)](https://vibemaker.cz/clanek/smart-ai-generator-ukolu/)
+<p align="center">
+  <a href="https://vibemaker.cz/clanek/smart-ai-generator-ukolu/">
+    <img src="docs/nahled.gif" alt="SMART-AI Learning Task Generator">
+  </a>
+</p>
 
 [Česky](README.cs.md)
 

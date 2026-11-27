@@ -2,7 +2,11 @@
 
 > Online článek a kontext na Vibemaker: [Generátor SMART-AI úkolů](https://vibemaker.cz/clanek/smart-ai-generator-ukolu/)
 
-[![Generátor SMART-AI úkolů](docs/nahled.gif)](https://vibemaker.cz/clanek/smart-ai-generator-ukolu/)
+<p align="center">
+  <a href="https://vibemaker.cz/clanek/smart-ai-generator-ukolu/">
+    <img src="docs/nahled.gif" alt="Generátor SMART-AI úkolů">
+  </a>
+</p>
 
 [English](README.md)
 
